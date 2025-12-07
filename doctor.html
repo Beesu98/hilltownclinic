@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Doctor Dashboard - Hilltown Clinic</title>
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+<link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css" rel="stylesheet">
+
+<style>
+    body { background: #e8fff5; font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; }
+    .card { border-radius: 15px; box-shadow: 0 6px 20px rgba(0,0,0,0.1); transition: transform 0.3s; }
+    .card:hover { transform: translateY(-5px); }
+    .btn-dashboard { border-radius: 10px; font-weight: bold; }
+    .dashboard-header { margin-bottom: 30px; }
+    .summary-card { border-left: 5px solid #28a745; }
+</style>
+</head>
+<body class="container mt-4">
+
+<!-- Header -->
+<div class="text-center dashboard-header">
+    <h2 class="text-success fw-bold">Doctor Dashboard</h2>
+    <p>Welcome, <span class="fw-semibold">Dr. Name</span> – Manage your patients and appointments</p>
+</div>
+
+<!-- Summary Section -->
+<div class="row mb-4">
+    <div class="col-md-4 mb-3">
+        <div class="card p-3 summary-card">
+            <h5><i class="bi bi-people-fill"></i> My Patients</h5>
+            <h2 class="text-success">35</h2>
+        </div>
+    </div>
+    <div class="col-md-4 mb-3">
+        <div class="card p-3 summary-card" style="border-color: #ffc107;">
+            <h5><i class="bi bi-calendar-check-fill"></i> Appointments Today</h5>
+            <h2 class="text-warning">12</h2>
+        </div>
+    </div>
+    <div class="col-md-4 mb-3">
+        <div class="card p-3 summary-card" style="border-color: #0d6efd;">
+            <h5><i class="bi bi-journal-medical"></i> Pending Reports</h5>
+            <h2 class="text-primary">5</h2>
+        </div>
+    </div>
+</div>
+
+<!-- Main Actions -->
+<div class="row g-4">
+    <div class="col-md-4">
+        <div class="card p-4 text-center">
+            <i class="bi bi-people-fill fs-1 text-success mb-2"></i>
+            <h5 class="mb-2 fw-bold">View My Patients</h5>
+            <p>See detailed patient profiles and medical history.</p>
+            <a href="view_patients.html" class="btn btn-success btn-dashboard w-100">Go</a>
+        </div>
+    </div>
+
+    <div class="col-md-4">
+        <div class="card p-4 text-center">
+            <i class="bi bi-pencil-square fs-1 text-primary mb-2"></i>
+            <h5 class="mb-2 fw-bold">Update Medical Reports</h5>
+            <p>Write or update patient diagnoses and prescriptions.</p>
+            <a href="update_reports.html" class="btn btn-primary btn-dashboard w-100">Go</a>
+        </div>
+    </div>
+
+    <div class="col-md-4">
+        <div class="card p-4 text-center">
+            <i class="bi bi-calendar fs-1 text-warning mb-2"></i>
+            <h5 class="mb-2 fw-bold">Manage Appointments</h5>
+            <p>Approve, reschedule, or view your appointments.</p>
+            <a href="appointments.html" class="btn btn-warning btn-dashboard w-100">Go</a>
+        </div>
+    </div>
+
+    <div class="col-md-4">
+        <div class="card p-4 text-center">
+            <i class="bi bi-file-earmark-text-fill fs-1 text-info mb-2"></i>
+            <h5 class="mb-2 fw-bold">Prescriptions</h5>
+            <p>Create, print, or manage patient prescriptions.</p>
+            <a href="prescriptions.html" class="btn btn-info btn-dashboard w-100">Go</a>
+        </div>
+    </div>
+
+    <div class="col-md-4">
+        <div class="card p-4 text-center">
+            <i class="bi bi-chat-left-text-fill fs-1 text-secondary mb-2"></i>
+            <h5 class="mb-2 fw-bold">Messages / Notifications</h5>
+            <p>Communicate with patients or admin staff securely.</p>
+            <a href="messages.html" class="btn btn-secondary btn-dashboard w-100">Go</a>
+        </div>
+    </div>
+
+    <div class="col-md-4">
+        <div class="card p-4 text-center">
+            <i class="bi bi-bar-chart-fill fs-1 text-dark mb-2"></i>
+            <h5 class="mb-2 fw-bold">Reports & Analytics</h5>
+            <p>View statistics on your patients and treatment outcomes.</p>
+            <a href="doctor_reports.html" class="btn btn-dark btn-dashboard w-100">Go</a>
+        </div>
+    </div>
+
+    <div class="col-md-4">
+        <div class="card p-4 text-center">
+            <i class="bi bi-gear-fill fs-1 text-muted mb-2"></i>
+            <h5 class="mb-2 fw-bold">Profile Settings</h5>
+            <p>Update your profile, password, or contact info.</p>
+            <a href="profile_settings.html" class="btn btn-secondary btn-dashboard w-100">Go</a>
+        </div>
+    </div>
+</div>
+
+</body>
+</html>

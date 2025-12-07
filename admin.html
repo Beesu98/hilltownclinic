@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin Dashboard - Hilltown Clinic</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css" rel="stylesheet">
+
+    <style>
+        body { background: #f8f9fa; font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; }
+        .card { border-radius: 15px; box-shadow: 0 6px 20px rgba(0,0,0,0.1); transition: transform 0.3s; }
+        .card:hover { transform: translateY(-5px); }
+        .btn-dashboard { border-radius: 10px; font-weight: bold; }
+        .dashboard-header { margin-bottom: 30px; }
+        .summary-card { border-left: 5px solid #0d6efd; }
+    </style>
+</head>
+<body class="container mt-4">
+
+<!-- Header -->
+<div class="text-center dashboard-header">
+    <h2 class="text-primary fw-bold">Admin Dashboard</h2>
+    <p>Welcome, <span class="fw-semibold">Admin</span> – Manage all aspects of Hilltown Clinic</p>
+</div>
+
+<!-- Summary Section -->
+<div class="row mb-4">
+    <div class="col-md-4 mb-3">
+        <div class="card p-3 summary-card">
+            <h5><i class="bi bi-people-fill"></i> Total Patients</h5>
+            <h2 class="text-primary">128</h2>
+        </div>
+    </div>
+    <div class="col-md-4 mb-3">
+        <div class="card p-3 summary-card" style="border-color: #198754;">
+            <h5><i class="bi bi-person-badge-fill"></i> Total Doctors</h5>
+            <h2 class="text-success">15</h2>
+        </div>
+    </div>
+    <div class="col-md-4 mb-3">
+        <div class="card p-3 summary-card" style="border-color: #fd7e14;">
+            <h5><i class="bi bi-calendar-check-fill"></i> Appointments Today</h5>
+            <h2 class="text-warning">34</h2>
+        </div>
+    </div>
+</div>
+
+<!-- Main Actions -->
+<div class="row g-4">
+    <div class="col-md-4">
+        <div class="card p-4 text-center">
+            <i class="bi bi-person-plus-fill fs-1 text-danger mb-2"></i>
+            <h5 class="mb-2 fw-bold">Manage Doctors</h5>
+            <p>Add, edit, or remove doctor profiles.</p>
+            <a href="manage_doctors.html" class="btn btn-danger btn-dashboard w-100">Go</a>
+        </div>
+    </div>
+
+    <div class="col-md-4">
+        <div class="card p-4 text-center">
+            <i class="bi bi-people-fill fs-1 text-primary mb-2"></i>
+            <h5 class="mb-2 fw-bold">Manage Patients</h5>
+            <p>View, edit, or remove patient records.</p>
+            <a href="view_patients.html" class="btn btn-primary btn-dashboard w-100">Go</a>
+        </div>
+    </div>
+
+    <div class="col-md-4">
+        <div class="card p-4 text-center">
+            <i class="bi bi-journal-medical fs-1 text-success mb-2"></i>
+            <h5 class="mb-2 fw-bold">Manage Appointments</h5>
+            <p>Approve, reschedule, or cancel appointments.</p>
+            <a href="appointments.html" class="btn btn-success btn-dashboard w-100">Go</a>
+        </div>
+    </div>
+
+    <div class="col-md-4">
+        <div class="card p-4 text-center">
+            <i class="bi bi-file-earmark-text fs-1 text-warning mb-2"></i>
+            <h5 class="mb-2 fw-bold">Reports & Analytics</h5>
+            <p>View patient trends, doctor schedules, and statistics.</p>
+            <a href="reports.html" class="btn btn-warning btn-dashboard w-100">Go</a>
+        </div>
+    </div>
+
+    <div class="col-md-4">
+        <div class="card p-4 text-center">
+            <i class="bi bi-gear-fill fs-1 text-secondary mb-2"></i>
+            <h5 class="mb-2 fw-bold">System Settings</h5>
+            <p>Manage website configurations and user roles.</p>
+            <a href="settings.html" class="btn btn-secondary btn-dashboard w-100">Go</a>
+        </div>
+    </div>
+
+    <div class="col-md-4">
+        <div class="card p-4 text-center">
+            <i class="bi bi-person-badge fs-1 text-info mb-2"></i>
+            <h5 class="mb-2 fw-bold">User Management</h5>
+            <p>Create or reset passwords for doctors and patients.</p>
+            <a href="user_management.html" class="btn btn-info btn-dashboard w-100">Go</a>
+        </div>
+    </div>
+</div>
+
+</body>
+</html>
